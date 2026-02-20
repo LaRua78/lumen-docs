@@ -1,0 +1,11 @@
+{
+  "name": "LumenDocs - Consulta Técnica",
+  "description": "Interface minimalista para consulta de manuais de iluminação, plantas de auditório e riders técnicos.",
+  "requestFramePermissions": [],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    }
+  ]
+}
